@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What's For Dinner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="brand">
+        <div class="brand-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z"/>
+          </svg>
+        </div>
+        <div>
+          <h1>What's For Dinner</h1>
+          <p>Your daily meal inspiration</p>
+        </div>
+      </div>
+
+      <div class="nav-actions">
+        <!-- Bookmark Icon -->
+        <button class="icon-btn" title="Saved Recipes">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17 3H7c-1.1 0-2 .9-2 2v16l7-3 7 3V5c0-1.1-.9-2-2-2z"/>
+          </svg>
+        </button>
+
+        <!-- History Clock Icon -->
+        <button class="icon-btn" title="History">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M13 3a9 9 0 0 0-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.954 8.954 0 0 0 13 21a9 9 0 0 0 0-18zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/>
+          </svg>
+        </button>
+
+        <!-- Settings Gear Icon -->
+        <button class="icon-btn" title="Settings">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.488.488 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/>
+          </svg>
+        </button>
+
+        <!-- Circular Profile Avatar -->
+        <img
+          src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80"
+          alt="User profile"
+          class="profile-avatar"
+        />
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Recipe Card -->
+  <main class="main-wrapper">
+    <section class="recipe-card">
+      <!-- Left Column: Image & Time Stats -->
+      <div class="recipe-media">
+        <div class="rating-badge">
+          ⭐ <strong id="recipe-rating">4.5</strong>
+          <span id="recipe-reviews">(156 reviews)</span>
+        </div>
+
+        <img
+          id="recipe-image"
+          src=""
+          alt="Meal preview"
+          class="meal-img"
+        />
+
+        <div class="stats-overlay">
+          <div class="stat-item">
+            <span class="stat-icon orange">🕒</span>
+            <span class="stat-label">Prep Time</span>
+            <strong id="prep-time">20 min</strong>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon red">🔥</span>
+            <span class="stat-label">Cook Time</span>
+            <strong id="cook-time">35 min</strong>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon blue">👥</span>
+            <span class="stat-label">Servings</span>
+            <strong id="servings">2 people</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Details, Tabs & Button -->
+      <div class="recipe-content">
+        <div class="header-row">
+          <div class="badges">
+            <span id="badge-difficulty" class="badge badge-green">Easy</span>
+            <span id="badge-cuisine" class="badge badge-blue">Mediterranean</span>
+          </div>
+          <div class="card-actions">
+            <button class="action-square" title="Bookmark">🔖</button>
+            <button class="action-square" title="Share">🔗</button>
+          </div>
+        </div>
+
+        <h2 id="recipe-title">Mediterranean Quinoa Bowl</h2>
+        <p id="recipe-subtitle" class="subtitle">
+          Healthy bowl with quinoa, vegetables, and tahini dressing
+        </p>
+
+        <!-- Extended Prep Time Warning (> 45 mins) -->
+        <div id="extended-warning" class="warning-box hidden">
+          <span class="warning-icon">⚠️</span>
+          <div>
+            <strong>Extended Preparation Time</strong>
+            <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+          </div>
+        </div>
+
+        <!-- Tabs Navigation -->
+        <div class="tabs-bar">
+          <button class="tab-btn active" data-tab="ingredients">📋 Ingredients</button>
+          <button class="tab-btn" data-tab="instructions">📖 Instructions</button>
+          <button class="tab-btn" data-tab="nutrition">🥗 Nutrition</button>
+          <button class="tab-btn" data-tab="tips">💡 Chef's Tips</button>
+        </div>
+
+        <!-- Dynamic Tab Content Area -->
+        <div id="tab-panel" class="tab-panel"></div>
+
+        <!-- Randomize Button -->
+        <div class="footer-action">
+          <button id="random-btn" class="primary-btn">
+            🔄 Try Another Recipe
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
